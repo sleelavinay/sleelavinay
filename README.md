@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=67BFE8&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Creating+playable+worlds;Exploring+AI+in+game+development" alt="Developer interests"/>
 
-[![Skybound Odyssey](https://img.shields.io/badge/SKYBOUND_ODYSSEY-367B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay/g1)
+[![Skybound Odyssey](https://img.shields.io/badge/PLAY_SKYBOUND_ODYSSEY-367B78?style=for-the-badge)](https://sleelavinay.github.io/g1/)
 [![Rift Runner](https://img.shields.io/badge/PLAY_RIFT_RUNNER-246B86?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
 [![Neon Snake](https://img.shields.io/badge/PLAY_NEON_SNAKE-476A9C?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
 
@@ -27,13 +27,13 @@ I'm a B.Tech Computer Science and Engineering student exploring game development
 ### 01 / Skybound Odyssey
 **Parkour · Adventure · Platformer**
 
-<a href="https://github.com/sleelavinay/g1"><img src="./assets/skybound-odyssey.svg" width="100%" alt="Skybound Odyssey illustrated artwork"/></a>
+<a href="https://sleelavinay.github.io/g1/"><img src="./assets/skybound-odyssey.svg" width="100%" alt="Skybound Odyssey illustrated artwork"/></a>
 
 Leap across floating islands, discover hidden keys, collect gems and unlock portals through three handcrafted worlds. Double jumps, dash movement, moving platforms, spring pads and checkpoints.
 
 `3 worlds` · `Parkour physics` · `Touch controls` · `Responsive canvas`
 
-[**Game repository & instructions ↗**](https://github.com/sleelavinay/g1) · [Game website (requires Pages deployment) ↗](https://sleelavinay.github.io/g1/)
+[**Play Skybound Odyssey ↗**](https://sleelavinay.github.io/g1/) · [View source ↗](https://github.com/sleelavinay/g1)
 
 ### 02 / Rift Runner — Chroma
 **Sci-fi · Survival · Action**
