@@ -2,89 +2,120 @@
 
 <img src="./assets/profile-banner.svg" width="100%" alt="Leela Vinay Sammeta — developer portfolio"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=21&amp;duration=2800&amp;pause=1300&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+interactive+experiences;Exploring+AI+in+games;Turning+data+into+insights" alt="Developer interests"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Building+interactive+experiences;Exploring+AI+and+the+world+of+games" alt="Developer interests"/>
 
-[![Followers](https://img.shields.io/github/followers/sleelavinay?style=flat-square&color=36BFA1)](https://github.com/sleelavinay?tab=followers)
-[![Stars](https://img.shields.io/github/stars/sleelavinay?style=flat-square&color=9476D6)](https://github.com/sleelavinay?tab=repositories)
+[![Play my game](https://img.shields.io/badge/PLAY_MY_GAME-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
+[![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-55438C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay?tab=repositories)
 
 </div>
 
-## 01 / Developer identity
+## ✦ Behind the keyboard
 
-I'm a B.Tech Computer Science and Engineering student exploring interactive software, artificial intelligence and data analytics. My ambition is to develop games that combine engaging mechanics with intelligent systems.
+I'm a B.Tech Computer Science and Engineering student who enjoys building interactive software and finding meaningful patterns in data. My ambition is to create games that bring together engaging gameplay and artificial intelligence.
 
-| 🎮 Create | 🧠 Explore | 📊 Understand |
-| :--- | :--- | :--- |
-| Game mechanics | AI in games | Data insights |
+<table>
+<tr>
+<td width="33%" align="center"><h3>🎮 CREATE</h3><b>Game Development</b><br/><sub>Interactive worlds &amp; game mechanics</sub></td>
+<td width="33%" align="center"><h3>🧠 EXPLORE</h3><b>Artificial Intelligence</b><br/><sub>Intelligent gameplay &amp; new possibilities</sub></td>
+<td width="33%" align="center"><h3>📊 DISCOVER</h3><b>Data Analytics</b><br/><sub>Patterns, insights &amp; visualization</sub></td>
+</tr>
+</table>
 
-## 02 / Project showcase
+## ✦ Selected work
 
-### 🎮 Neon Snake — web arcade
+<table>
+<tr><td width="100%">
 
-Neon visuals, keyboard and mobile controls, saved high scores, pause and replay. Built with HTML, CSS and JavaScript.
+### 🎮 01 — Neon Snake
+**Interactive browser arcade**
 
-[![Play](https://img.shields.io/badge/PLAY_GAME-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
-[![Code](https://img.shields.io/badge/SOURCE_CODE-202B40?style=for-the-badge&logo=github)](https://github.com/sleelavinay/neon-snake-game)
+A neon-inspired version of the classic Snake game with keyboard and mobile controls, saved best scores, pause and replay.
 
-### 📊 Student Performance Analysis
+![HTML](https://img.shields.io/badge/HTML5-17243A?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS3-17243A?style=flat-square&logo=css3) ![JavaScript](https://img.shields.io/badge/JavaScript-17243A?style=flat-square&logo=javascript)
 
-Python-based exploratory data analysis, missing-value checks, statistical summaries, correlations and heatmaps.
+[**Play live ↗**](https://sleelavinay.github.io/neon-snake-game/) · [View source ↗](https://github.com/sleelavinay/neon-snake-game)
 
-[Explore project](https://github.com/sleelavinay/student-performance-analysis)
+</td></tr>
+</table>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🎫 Customer Support Tickets Analysis
+### 📈 02 — Student Performance
 
-Data cleaning and exploratory analysis of customer support ticket records.
+Exploratory analysis of student performance data using statistical summaries, correlations and visualizations.
 
-[Explore project](https://github.com/sleelavinay/customer-support-tickets-analysis)
+`Python` · `EDA` · `Heatmaps`
 
-## 03 / Developer toolkit
+[Explore project ↗](https://github.com/sleelavinay/student-performance-analysis)
 
-| Area | Technologies |
+</td>
+<td width="50%" valign="top">
+
+### 🎫 03 — Customer Support Tickets
+
+Cleaning and exploring customer support ticket data to understand the dataset.
+
+`Data cleaning` · `EDA`
+
+[Explore project ↗](https://github.com/sleelavinay/customer-support-tickets-analysis)
+
+</td>
+</tr>
+</table>
+
+## ✦ My technical toolkit
+
+<div align="center">
+
+**Languages & web**
+
+<img src="https://skillicons.dev/icons?i=c,java,py,js,html,css&amp;theme=dark" alt="C, Java, Python, JavaScript, HTML, CSS"/>
+
+**Game development & tools**
+
+<img src="https://skillicons.dev/icons?i=unity,git,github,vscode&amp;theme=dark" alt="Unity, Git, GitHub, VS Code"/>
+
+**Data analytics & databases**
+
+![SQL](https://img.shields.io/badge/SQL-26344B?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-26344B?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-26344B?style=for-the-badge&logo=numpy)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-26344B?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-26344B?style=for-the-badge)
+![Colab](https://img.shields.io/badge/Colab-26344B?style=for-the-badge&logo=googlecolab)
+
+</div>
+
+## ✦ Learning journey
+
+| Focus | What I'm working toward |
 | :--- | :--- |
-| Programming | <img src="https://skillicons.dev/icons?i=c,java,py,js" alt="C, Java, Python, JavaScript"/> |
-| Web & databases | <img src="https://skillicons.dev/icons?i=html,css,mysql" alt="HTML, CSS, MySQL"/> |
-| Game development | <img src="https://skillicons.dev/icons?i=unity" alt="Unity"/> |
-| Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/> |
-| Analytics | Pandas · NumPy · Matplotlib · Seaborn · Google Colab |
+| **01 / Fundamentals** | Data structures, algorithms and software development |
+| **02 / Game systems** | Unity, interactive mechanics and playable experiences |
+| **03 / Intelligence** | Exploring AI applications in games |
+| **04 / Analytics** | Practical data analysis and visualization |
 
-## 04 / Learning roadmap
+## ✦ Certifications & training
 
-- Strengthen problem-solving through data structures and algorithms.
-- Build interactive games and explore Unity.
-- Learn how AI can improve gameplay.
-- Develop practical data analytics and software development skills.
-
-## 05 / Credentials & training
-
+**Game development and cloud**
 - Cloud Game Development Virtual Internship — AICTE–EduSkills
 - Cloud Game Development Knowledge Badge Assessment
 - AWS for Games: Cloud Game Development — Knowledge Badge Readiness Path
 - Game Server Hosting on AWS
+
+**Cloud databases**
 - AWS for Games — Databases
 - Amazon Aurora MySQL and Amazon RDS MySQL
 
-## 06 / Development activity
+---
 
 <div align="center">
 
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=sleelavinay&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=49F2BD&amp;icon_color=A78BFA" alt="GitHub statistics"/>
-<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sleelavinay&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=49F2BD" alt="Repository languages"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=sleelavinay&amp;theme=dark&amp;hide_border=true&amp;ring=49F2BD&amp;fire=A78BFA" alt="Contribution streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sleelavinay&amp;bg_color=0b1425&amp;color=c5d5e8&amp;line=49f2bd&amp;point=a78bfa&amp;hide_border=true" alt="Contribution graph"/>
-
-</div>
-
-## 07 / Next level
-
-Build a portfolio of playable experiences, useful analytical projects and eventually AI-powered games.
-
-<div align="center">
+### Every idea starts somewhere.
 
 **BUILD · PLAY · LEARN · REPEAT**
 
-[Explore my repositories](https://github.com/sleelavinay?tab=repositories)
+[Explore my GitHub projects](https://github.com/sleelavinay?tab=repositories)
 
 </div>
