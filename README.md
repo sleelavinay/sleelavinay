@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Building+interactive+experiences;Exploring+AI+and+the+world+of+games" alt="Developer interests"/>
 
-[![Play my game](https://img.shields.io/badge/PLAY_RIFT_RUNNER-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
+[![Play my game](https://img.shields.io/badge/PLAY_ECLIPSE-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
 [![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-55438C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay?tab=repositories)
 
 </div>
@@ -27,9 +27,9 @@ I'm a B.Tech Computer Science and Engineering student who enjoys building intera
 <tr><td width="100%">
 
 ### 🎮 01 — RIFT RUNNER
-**Neon arena survival · Featured game**
+**Eclipse Edition · Neon sci-fi survival**
 
-Survive increasingly dangerous enemy waves, dash through the swarm and choose a new upgrade after each round. Automatic targeting, four enemy types, boss encounters every fifth wave, optional sound and mobile controls.
+Choose from three difficulty modes, chain kills for up to 8× score, unleash a pulse shockwave and dodge enemy projectiles. Five enemy types, evolving boss volleys, randomized upgrades and a redesigned neon arena.
 
 <img src="./assets/rift-runner.svg" width="100%" alt="Rift Runner — illustrated game showcase"/>
 
