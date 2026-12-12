@@ -2,10 +2,10 @@
 
 <img src="./assets/profile-banner.svg" width="100%" alt="Leela Vinay Sammeta — developer portfolio"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Building+interactive+experiences;Exploring+AI+and+the+world+of+games" alt="Developer interests"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=67BFE8&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Building+interactive+experiences;Exploring+AI+and+the+world+of+games" alt="Developer interests"/>
 
-[![Play my game](https://img.shields.io/badge/PLAY_CHROMA-9B427C?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
-[![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-55438C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay?tab=repositories)
+[![Play my game](https://img.shields.io/badge/PLAY_CHROMA-246B86?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
+[![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-315773?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay?tab=repositories)
 
 </div>
 
@@ -29,7 +29,7 @@ I'm a B.Tech Computer Science and Engineering student who enjoys building intera
 ### 🎮 01 — RIFT RUNNER
 **Chroma · Colourful sci-fi survival**
 
-Choose your ship, travel through four colourful worlds, collect power-ups and complete bonus missions. Three difficulty modes, five enemy types, boss encounters and randomized upgrades.
+Choose your ship, explore four worlds, collect power-ups and complete bonus missions. A responsive, full-viewport arena adapts to desktop, tablet and mobile, with a full-screen option on supported browsers.
 
 <img src="./assets/rift-runner.svg" width="100%" alt="Rift Runner — illustrated game showcase"/>
 
@@ -41,32 +41,11 @@ Choose your ship, travel through four colourful worlds, collect power-ups and co
 
 </td></tr>
 </table>
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🐍 02 — Neon Snake
 
-### 📈 02 — Student Performance
+A refreshed classic arcade with three game modes, maze obstacles, timed bonus stars and responsive touch controls.
 
-Exploratory analysis of student performance data using statistical summaries, correlations and visualizations.
-
-`Python` · `EDA` · `Heatmaps`
-
-[Explore project ↗](https://github.com/sleelavinay/student-performance-analysis)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎫 03 — Customer Support Tickets
-
-Cleaning and exploring customer support ticket data to understand the dataset.
-
-`Data cleaning` · `EDA`
-
-[Explore project ↗](https://github.com/sleelavinay/customer-support-tickets-analysis)
-
-</td>
-</tr>
-</table>
+[**Play Snake ↗**](https://sleelavinay.github.io/neon-snake-game/classic-snake.html) · [View source ↗](https://github.com/sleelavinay/neon-snake-game/blob/main/classic-snake.html)
 
 ## ✦ My technical toolkit
 
