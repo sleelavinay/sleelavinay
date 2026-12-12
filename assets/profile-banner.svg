@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Leela Vinay Sammeta — developer portfolio</title>
+<desc id="desc">A midnight arcade-inspired banner with mint circuit lines and a violet game controller motif.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1425"/><stop offset="1" stop-color="#19132E"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#49F2BD"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#9DB6C9" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="22" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="308" rx="22" fill="url(#grid)" stroke="#32455D"/>
+<path d="M45 44h65l16 16h100M45 264h128l17-17h95M920 44h135l20 20h80M978 263h100l22-22h55" stroke="#49F2BD" stroke-opacity=".55" stroke-width="2" fill="none"/>
+<circle cx="45" cy="44" r="4" fill="#49F2BD"/><circle cx="1155" cy="241" r="4" fill="#A78BFA"/>
+<text x="62" y="100" fill="#49F2BD" font-family="monospace" font-size="17" letter-spacing="4">PLAYER / DEVELOPER / LEARNER</text>
+<text x="58" y="166" fill="#F4F8FF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="55">Leela Vinay Sammeta</text>
+<text x="62" y="211" fill="#B9C7D9" font-family="Arial, Helvetica, sans-serif" font-size="23">Game development  •  AI exploration  •  Data analytics</text>
+<rect x="62" y="232" width="125" height="4" rx="2" fill="url(#accent)"/>
+<g transform="translate(888 88)">
+<rect x="0" y="0" width="244" height="134" rx="22" fill="#121E34" stroke="#47607A"/>
+<path d="M64 36h116c14 0 25 10 29 24l11 36c5 17-10 29-24 19l-25-20H73l-25 20c-14 10-29-2-24-19l11-36c4-14 15-24 29-24Z" fill="#192D43" stroke="url(#accent)" stroke-width="3"/>
+<path d="M76 54v34M59 71h34" stroke="#49F2BD" stroke-width="8" stroke-linecap="round"/>
+<circle cx="176" cy="54" r="6" fill="#A78BFA"/><circle cx="191" cy="70" r="6" fill="#49F2BD"/><circle cx="161" cy="70" r="6" fill="#49F2BD"/><circle cx="176" cy="86" r="6" fill="#A78BFA"/>
+<path d="M113 70h8m10 0h8" stroke="#C3D1DF" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>
