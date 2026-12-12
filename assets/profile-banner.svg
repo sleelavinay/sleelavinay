@@ -1,24 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
-<title id="title">Leela Vinay Sammeta — developer portfolio</title>
-<desc id="desc">A midnight arcade-inspired banner with mint circuit lines and a violet game controller motif.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="t d">
+<title id="t">Leela Vinay Sammeta</title><desc id="d">Midnight arcade portfolio with an abstract game world and orbiting neon details.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1425"/><stop offset="1" stop-color="#19132E"/></linearGradient>
-  <linearGradient id="accent"><stop stop-color="#49F2BD"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#9DB6C9" stroke-opacity=".08"/></pattern>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090F21"/><stop offset="1" stop-color="#21143B"/></linearGradient>
+<linearGradient id="a" x2="1" y2=".3"><stop stop-color="#5FF2C6"/><stop offset="1" stop-color="#B49BFF"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#7652D9" stop-opacity=".38"/><stop offset="1" stop-color="#7652D9" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A6B9DA" opacity=".12"/></pattern>
+<clipPath id="clip"><rect width="1200" height="350" rx="23"/></clipPath>
 </defs>
-<rect width="1200" height="310" rx="22" fill="url(#bg)"/>
-<rect x="1" y="1" width="1198" height="308" rx="22" fill="url(#grid)" stroke="#32455D"/>
-<path d="M45 44h65l16 16h100M45 264h128l17-17h95M920 44h135l20 20h80M978 263h100l22-22h55" stroke="#49F2BD" stroke-opacity=".55" stroke-width="2" fill="none"/>
-<circle cx="45" cy="44" r="4" fill="#49F2BD"/><circle cx="1155" cy="241" r="4" fill="#A78BFA"/>
-<text x="62" y="100" fill="#49F2BD" font-family="monospace" font-size="17" letter-spacing="4">PLAYER / DEVELOPER / LEARNER</text>
-<text x="58" y="166" fill="#F4F8FF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="55">Leela Vinay Sammeta</text>
-<text x="62" y="211" fill="#B9C7D9" font-family="Arial, Helvetica, sans-serif" font-size="23">Game development  •  AI exploration  •  Data analytics</text>
-<rect x="62" y="232" width="125" height="4" rx="2" fill="url(#accent)"/>
-<g transform="translate(888 88)">
-<rect x="0" y="0" width="244" height="134" rx="22" fill="#121E34" stroke="#47607A"/>
-<path d="M64 36h116c14 0 25 10 29 24l11 36c5 17-10 29-24 19l-25-20H73l-25 20c-14 10-29-2-24-19l11-36c4-14 15-24 29-24Z" fill="#192D43" stroke="url(#accent)" stroke-width="3"/>
-<path d="M76 54v34M59 71h34" stroke="#49F2BD" stroke-width="8" stroke-linecap="round"/>
-<circle cx="176" cy="54" r="6" fill="#A78BFA"/><circle cx="191" cy="70" r="6" fill="#49F2BD"/><circle cx="161" cy="70" r="6" fill="#49F2BD"/><circle cx="176" cy="86" r="6" fill="#A78BFA"/>
-<path d="M113 70h8m10 0h8" stroke="#C3D1DF" stroke-width="3" stroke-linecap="round"/>
+<g clip-path="url(#clip)">
+<rect width="1200" height="350" fill="url(#bg)"/><rect width="1200" height="350" fill="url(#dots)"/>
+<circle cx="970" cy="170" r="260" fill="url(#glow)"/>
+<path d="M735 350 1020 0M810 350 1095 0M885 350 1170 0" stroke="#AD98FF" stroke-opacity=".10" stroke-width="45"/>
+<g fill="none" stroke="#8494B6" stroke-opacity=".35"><ellipse cx="975" cy="174" rx="184" ry="119" transform="rotate(-24 975 174)"/><ellipse cx="975" cy="174" rx="154" ry="153" stroke-dasharray="3 12"/><circle cx="975" cy="174" r="109"/></g>
+<circle cx="840" cy="248" r="6" fill="#5FF2C6"/><circle cx="1112" cy="103" r="5" fill="#B49BFF"/>
+<g transform="translate(855 109)">
+<rect x="10" y="6" width="220" height="130" rx="28" fill="#101A31" stroke="#6D66AD" stroke-width="2"/>
+<path d="M64 30h112c15 0 28 12 32 27l10 34c5 18-12 29-26 19l-24-18H72l-24 18c-14 10-31-1-26-19l10-34c4-15 17-27 32-27Z" fill="#243252" stroke="url(#a)" stroke-width="3"/>
+<path d="M69 49v31M53 65h32" stroke="#5FF2C6" stroke-width="7" stroke-linecap="round"/>
+<circle cx="173" cy="49" r="5.5" fill="#B49BFF"/><circle cx="188" cy="65" r="5.5" fill="#5FF2C6"/><circle cx="158" cy="65" r="5.5" fill="#5FF2C6"/><circle cx="173" cy="80" r="5.5" fill="#B49BFF"/>
+<path d="M109 65h7m12 0h7" stroke="#DFE8FF" stroke-width="3" stroke-linecap="round"/>
 </g>
+<rect x="55" y="44" width="276" height="34" rx="17" fill="#172C37" stroke="#366A68"/>
+<circle cx="75" cy="61" r="4" fill="#5FF2C6"/>
+<text x="89" y="66" font-family="monospace" font-size="13" letter-spacing="1.6" fill="#85E8D1">PERSONAL DEVELOPER PORTFOLIO</text>
+<text x="55" y="145" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="400" fill="#C7D2E9">Leela Vinay</text>
+<text x="51" y="219" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700" fill="#F4F7FF">Sammeta<tspan fill="#5FF2C6">.</tspan></text>
+<text x="57" y="268" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#B8C5DD">Game development  /  AI exploration  /  Data analytics</text>
+<rect x="57" y="293" width="170" height="4" rx="2" fill="url(#a)"/>
+<text x="1144" y="321" text-anchor="end" font-family="monospace" font-size="13" letter-spacing="2" fill="#A5A6C9">BUILD WHAT YOU IMAGINE</text>
+</g><rect x="1" y="1" width="1198" height="348" rx="23" fill="none" stroke="#45476C"/>
 </svg>
