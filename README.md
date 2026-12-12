@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Building+interactive+experiences;Exploring+AI+and+the+world+of+games" alt="Developer interests"/>
 
-[![Play my game](https://img.shields.io/badge/PLAY_MY_GAME-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
+[![Play my game](https://img.shields.io/badge/PLAY_RIFT_RUNNER-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
 [![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-55438C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay?tab=repositories)
 
 </div>
@@ -26,10 +26,14 @@ I'm a B.Tech Computer Science and Engineering student who enjoys building intera
 <table>
 <tr><td width="100%">
 
-### 🎮 01 — Neon Snake
-**Interactive browser arcade**
+### 🎮 01 — RIFT RUNNER
+**Neon arena survival · Featured game**
 
-A neon-inspired version of the classic Snake game with keyboard and mobile controls, saved best scores, pause and replay.
+Survive increasingly dangerous enemy waves, dash through the swarm and choose a new upgrade after each round. Automatic targeting, four enemy types, boss encounters every fifth wave, optional sound and mobile controls.
+
+<img src="./assets/rift-runner.svg" width="100%" alt="Rift Runner — illustrated game showcase"/>
+
+[Classic Snake archive](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
 
 ![HTML](https://img.shields.io/badge/HTML5-17243A?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS3-17243A?style=flat-square&logo=css3) ![JavaScript](https://img.shields.io/badge/JavaScript-17243A?style=flat-square&logo=javascript)
 
@@ -112,7 +116,7 @@ Cleaning and exploring customer support ticket data to understand the dataset.
 
 <div align="center">
 
-### Every idea starts somewhere.
+### From ideas to playable worlds.
 
 **BUILD · PLAY · LEARN · REPEAT**
 
