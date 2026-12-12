@@ -1,61 +1,61 @@
 <div align="center">
 
-# Hi, I'm Leela Vinay Sammeta 👋
+<img src="./assets/profile-banner.svg" width="100%" alt="Leela Vinay Sammeta — developer portfolio"/>
 
-**Computer Science Student · Aspiring Game Developer · AI Enthusiast**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=21&amp;duration=2800&amp;pause=1300&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+interactive+experiences;Exploring+AI+in+games;Turning+data+into+insights" alt="Developer interests"/>
 
-Building interactive experiences, exploring AI, and learning through real-world projects.
-
-[![GitHub](https://img.shields.io/badge/GitHub-sleelavinay-181717?style=for-the-badge&logo=github)](https://github.com/sleelavinay)
-[![Play Neon Snake](https://img.shields.io/badge/Play-Neon%20Snake-00A86B?style=for-the-badge&logo=javascript&logoColor=white)](https://sleelavinay.github.io/neon-snake-game/)
+[![Followers](https://img.shields.io/github/followers/sleelavinay?style=flat-square&color=36BFA1)](https://github.com/sleelavinay?tab=followers)
+[![Stars](https://img.shields.io/github/stars/sleelavinay?style=flat-square&color=9476D6)](https://github.com/sleelavinay?tab=repositories)
 
 </div>
 
----
+## 01 / Developer identity
 
-## About Me
+I'm a B.Tech Computer Science and Engineering student exploring interactive software, artificial intelligence and data analytics. My ambition is to develop games that combine engaging mechanics with intelligent systems.
 
-I'm a B.Tech Computer Science and Engineering student interested in software development, game development, artificial intelligence and data analysis. I enjoy turning ideas into working projects and improving my skills through hands-on learning.
-
-- 🎮 **Goal:** Become a game developer and explore how AI can make games more interactive and intelligent.
-- 🌱 **Currently learning:** Data structures and algorithms, software development, exploratory data analysis and AI integration in games.
-- 🧩 **Mindset:** Learn by building, experiment often and improve with every project.
-
-## Featured Projects
-
-| Project | What it does | Explore |
+| 🎮 Create | 🧠 Explore | 📊 Understand |
 | :--- | :--- | :--- |
-| 🎮 **Neon Snake Game** | Browser arcade game with neon visuals, keyboard and mobile controls, saved high scores, pause and replay. Built with HTML, CSS and JavaScript. | [Live demo](https://sleelavinay.github.io/neon-snake-game/) · [Source](https://github.com/sleelavinay/neon-snake-game) |
-| 📊 **Student Performance Analysis** | Python-based exploratory data analysis, including missing-value checks, statistical summaries, correlations and heatmap visualization. | [Source](https://github.com/sleelavinay/student-performance-analysis) |
+| Game mechanics | AI in games | Data insights |
 
-## Technical Toolkit
+## 02 / Project showcase
 
-**Programming & web**
+### 🎮 Neon Snake — web arcade
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+Neon visuals, keyboard and mobile controls, saved high scores, pause and replay. Built with HTML, CSS and JavaScript.
 
-**Data analysis**
+[![Play](https://img.shields.io/badge/PLAY_GAME-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
+[![Code](https://img.shields.io/badge/SOURCE_CODE-202B40?style=for-the-badge&logo=github)](https://github.com/sleelavinay/neon-snake-game)
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+### 📊 Student Performance Analysis
 
-**Game development & tools**
+Python-based exploratory data analysis, missing-value checks, statistical summaries, correlations and heatmaps.
 
-![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+[Explore project](https://github.com/sleelavinay/student-performance-analysis)
 
-## Certifications & Training
+### 🎫 Customer Support Tickets Analysis
+
+Data cleaning and exploratory analysis of customer support ticket records.
+
+[Explore project](https://github.com/sleelavinay/customer-support-tickets-analysis)
+
+## 03 / Developer toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| Programming | <img src="https://skillicons.dev/icons?i=c,java,py,js" alt="C, Java, Python, JavaScript"/> |
+| Web & databases | <img src="https://skillicons.dev/icons?i=html,css,mysql" alt="HTML, CSS, MySQL"/> |
+| Game development | <img src="https://skillicons.dev/icons?i=unity" alt="Unity"/> |
+| Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/> |
+| Analytics | Pandas · NumPy · Matplotlib · Seaborn · Google Colab |
+
+## 04 / Learning roadmap
+
+- Strengthen problem-solving through data structures and algorithms.
+- Build interactive games and explore Unity.
+- Learn how AI can improve gameplay.
+- Develop practical data analytics and software development skills.
+
+## 05 / Credentials & training
 
 - Cloud Game Development Virtual Internship — AICTE–EduSkills
 - Cloud Game Development Knowledge Badge Assessment
@@ -64,21 +64,27 @@ I'm a B.Tech Computer Science and Engineering student interested in software dev
 - AWS for Games — Databases
 - Amazon Aurora MySQL and Amazon RDS MySQL
 
-## GitHub Activity
+## 06 / Development activity
 
 <div align="center">
-  <a href="https://github.com/sleelavinay">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=sleelavinay&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/sleelavinay">
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sleelavinay&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top programming languages" />
-  </a>
+
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=sleelavinay&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=49F2BD&amp;icon_color=A78BFA" alt="GitHub statistics"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sleelavinay&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=49F2BD" alt="Repository languages"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=sleelavinay&amp;theme=dark&amp;hide_border=true&amp;ring=49F2BD&amp;fire=A78BFA" alt="Contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sleelavinay&amp;bg_color=0b1425&amp;color=c5d5e8&amp;line=49f2bd&amp;point=a78bfa&amp;hide_border=true" alt="Contribution graph"/>
+
 </div>
 
----
+## 07 / Next level
+
+Build a portfolio of playable experiences, useful analytical projects and eventually AI-powered games.
 
 <div align="center">
 
-**Learning, building, and improving — one project at a time.**
+**BUILD · PLAY · LEARN · REPEAT**
+
+[Explore my repositories](https://github.com/sleelavinay?tab=repositories)
 
 </div>
