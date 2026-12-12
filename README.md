@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=36BFA1&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Design.+Develop.+Discover.;Building+interactive+experiences;Exploring+AI+and+the+world+of+games" alt="Developer interests"/>
 
-[![Play my game](https://img.shields.io/badge/PLAY_ECLIPSE-167D68?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
+[![Play my game](https://img.shields.io/badge/PLAY_CHROMA-9B427C?style=for-the-badge)](https://sleelavinay.github.io/neon-snake-game/)
 [![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-55438C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sleelavinay?tab=repositories)
 
 </div>
@@ -27,9 +27,9 @@ I'm a B.Tech Computer Science and Engineering student who enjoys building intera
 <tr><td width="100%">
 
 ### 🎮 01 — RIFT RUNNER
-**Eclipse Edition · Neon sci-fi survival**
+**Chroma · Colourful sci-fi survival**
 
-Choose from three difficulty modes, chain kills for up to 8× score, unleash a pulse shockwave and dodge enemy projectiles. Five enemy types, evolving boss volleys, randomized upgrades and a redesigned neon arena.
+Choose your ship, travel through four colourful worlds, collect power-ups and complete bonus missions. Three difficulty modes, five enemy types, boss encounters and randomized upgrades.
 
 <img src="./assets/rift-runner.svg" width="100%" alt="Rift Runner — illustrated game showcase"/>
 
